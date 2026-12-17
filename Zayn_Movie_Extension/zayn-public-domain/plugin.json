@@ -1,0 +1,10 @@
+{
+  "packageName": "id.zayn.publicdomainmovies",
+  "name": "Zayn Public Domain Movies",
+  "version": 1,
+  "baseUrl": "https://archive.org",
+  "categories": [
+    "Movies"
+  ],
+  "description": "Film dari koleksi Prelinger Internet Archive. Pemutaran hanya untuk item yang metadata lisensinya secara eksplisit menyatakan public domain atau Creative Commons yang kompatibel."
+}

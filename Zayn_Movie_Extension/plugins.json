@@ -1,0 +1,9 @@
+[
+  {
+    "packageName": "id.zayn.publicdomainmovies",
+    "name": "Zayn Public Domain Movies",
+    "version": 1,
+    "url": "zayn-public-domain/plugin.js",
+    "pluginJson": "zayn-public-domain/plugin.json"
+  }
+]

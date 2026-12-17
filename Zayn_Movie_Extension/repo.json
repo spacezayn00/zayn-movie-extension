@@ -1,0 +1,6 @@
+{
+  "name": "Zayn Movie Extensions",
+  "description": "Katalog film legal dan domain publik untuk StreamLah / SkyStream.",
+  "version": 1,
+  "plugins": "plugins.json"
+}
